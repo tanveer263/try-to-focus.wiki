@@ -5,7 +5,7 @@ by all the general attitudes, ideas, and beliefs you came in contact with.
 Each new year of life added to your past, changing the way you viewed every new day,
 influencing how you reacted to everything from the simplest daily routines to complex events touching you, your family,
 and the world you lived in.
-![](https://techcrunch.com/wp-content/uploads/2015/01/hack.jpg?w=1390&crop=1)
+![Let's Begin](https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcQJ3gOq9mxkw7Q98VZ4oFyTy-eF5atPw7JGpw&usqp=CAU)
 We have discussed the fact that we can never be certain anything is true. We have considered the limitations on human understanding which make all human assertions of fact simply statements of belief. Does all this mean that what we believe to be true but cannot prove is any less true? Again, the answer is no. If something is true it is true whether or not you prove, believe in, or have even thought about, its truth.
 
 Literally billions of ideas and beliefs can be suggested to be true. We can propose assumptions which will send us off in any direction we might wish to go. Every day we see people who are certain of the absolute truth of their beliefs, never realizing they have talked themselves into accepting as absolutely true that which is, and must be, based on their assumptions. We can argue that we are descendants of Martians, that inanimate objects talk to each other, etc., etc., etc.
